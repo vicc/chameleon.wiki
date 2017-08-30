@@ -1,0 +1,15 @@
+**Usage**
+* [UIColor Methods](https://github.com/ViccAlexander/Chameleon/wiki/UIColor-Methods)
+   - [Flat Colors](https://github.com/ViccAlexander/Chameleon/wiki/UIColor-Methods#flat-colors)
+   - [Random Colors](https://github.com/ViccAlexander/Chameleon/wiki/UIColor-Methods#random-colors)
+   - [Complementary Colors](https://github.com/ViccAlexander/Chameleon/wiki/UIColor-Methods#complementary-colors)
+   - [Contrasting Colors](https://github.com/ViccAlexander/Chameleon/wiki/UIColor-Methods#contrasting-colors)
+   - [Flattening Non-Flat Colors](https://github.com/ViccAlexander/Chameleon/wiki/UIColor-Methods#flattening-non-flat-colors)
+   - [Gradient Colors](https://github.com/ViccAlexander/Chameleon/wiki/UIColor-Methods#gradient-colors)
+   - [Hex Colors](https://github.com/ViccAlexander/Chameleon/wiki/UIColor-Methods#hex-colors)
+   - [Lighter & Darker Colors](https://github.com/ViccAlexander/Chameleon/wiki/UIColor-Methods#lighter-and-darker-colors)
+* [Colors From Images](https://github.com/ViccAlexander/Chameleon/wiki/Colors-From-Images)
+* [UIStatusBarStyle Methods](https://github.com/ViccAlexander/Chameleon/wiki/UIStatusBarStyle-Methods)
+* [Color Scheme Methods](https://github.com/ViccAlexander/Chameleon/wiki/Color-Scheme-Methods)
+* [Theme Methods](https://github.com/ViccAlexander/Chameleon/wiki/Theme-Methods)
+
