@@ -1,4 +1,3 @@
-# Colors From Images
 
 Chameleon now supports the extraction of colors from images. You can either generate both flat and non-flat color schemes from an image, or easily extract the average color.
 
